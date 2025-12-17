@@ -1,0 +1,10 @@
+version: "3.9"
+
+services:
+  php:
+    build:
+      context: .
+      dockerfile: docker/php/Dockerfile
+    volumes:
+      - ./build:/custom-ext:ro
+    command: php index.php

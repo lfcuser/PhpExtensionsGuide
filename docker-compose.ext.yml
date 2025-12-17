@@ -1,0 +1,10 @@
+version: "3.9"
+
+services:
+  php-ext-builder:
+    build:
+      context: .
+      dockerfile: docker/build/Dockerfile
+    volumes:
+      - ./build:/ext-output
+    restart: "no"
